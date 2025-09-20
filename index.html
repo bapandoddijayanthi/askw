@@ -1,0 +1,238 @@
+llll<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Ashoka Women's Engineering College • Kurnool</title>
+  <style>
+    :root {
+      --primary: #7B2CBF;
+      --secondary: #9D4EDD;
+      --accent: #FF6F61;
+      --light-bg: #F8F9FA;
+      --dark-bg: #1E1E2F;
+      --gradient: linear-gradient(135deg, var(--primary), var(--secondary), var(--accent), var(--primary));
+    }
+    * { margin:0; padding:0; box-sizing:border-box; scroll-behavior:smooth; }
+    body {
+      font-family:'Segoe UI',sans-serif;
+      color:#fff;
+      background: var(--gradient);
+      background-size:400% 400%;
+      animation: gradientBG 12s ease infinite;
+    }
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    body.stopped {
+      animation: none;
+      background: linear-gradient(135deg, var(--secondary), var(--dark-bg));
+    }
+    header {
+      text-align: center; padding: 2rem 1rem;
+      background: rgba(0,0,0,0.2);
+      backdrop-filter: blur(10px);
+    }
+    header img {
+      width:100px; height:100px; border-radius:50%;
+      border:3px solid #fff; margin-bottom:1rem;
+      box-shadow:0 4px 12px rgba(0,0,0,0.3);
+      object-fit:cover;
+    }
+    header h1 { font-size:2.2rem; }
+    header p { font-size:1rem; opacity:0.9; }
+    nav {
+      display:flex; justify-content:center;
+      gap:1.5rem; padding:1rem;
+      background: rgba(255,255,255,0.2);
+      box-shadow:0 2px 4px rgba(0,0,0,0.1);
+    }
+    nav a {
+      color:#fff; text-decoration:none;
+      font-weight:600; transition:color .3s;
+    }
+    nav a:hover { color:var(--accent); }
+    .container { max-width:1100px; margin:auto; padding:2rem 1rem; }
+    section { margin-bottom:4rem; }
+    section h2 {
+      color:#fff; font-size:1.9rem; margin-bottom:1rem;
+      text-shadow:0 2px 4px rgba(0,0,0,0.6);
+    }
+    .glass-card {
+      background: rgba(255,255,255,0.3);
+      backdrop-filter: blur(10px);
+      border-radius:12px;
+      padding:1.5rem;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      margin-bottom:1.5rem;
+      transition:transform .3s;
+    }
+    .glass-card:hover { transform:translateY(-5px); }
+    .about-img, .grid img {
+      width:100%; border-radius:10px;
+      box-shadow:0 8px 20px rgba(0,0,0,0.2);
+      object-fit:cover;
+    }
+    .grid {
+      display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+      gap:2rem;
+    }
+    .facility-card {
+      background: rgba(255,255,255,0.3);
+      border-radius:10px;
+      box-shadow:0 6px 18px rgba(0,0,0,0.2);
+      overflow:hidden;
+      transition:transform .3s;
+      display:flex; flex-direction:column;
+    }
+    .facility-card:hover { transform: translateY(-5px); }
+    .facility-card img {
+      width:100%; height:160px; object-fit:cover;
+    }
+    .facility-card h3 {
+      margin:0.8rem 0 0.4rem;
+      text-align:center; color:#fff;
+      text-shadow:0 1px 3px rgba(0,0,0,0.5);
+    }
+    .facility-card p {
+      padding:0 1rem 1rem;
+      text-align:center; font-size:0.95rem;
+      color:#fff;
+      text-shadow:0 1px 3px rgba(0,0,0,0.5);
+      flex-grow:1;
+    }
+    .contact-card {
+      background: rgba(255,255,255,0.3);
+      backdrop-filter: blur(10px);
+      padding:2rem; border-radius:10px;
+      box-shadow:0 8px 20px rgba(0,0,0,0.2);
+    }
+    .contact-card p {
+      margin-bottom:0.8rem; font-size:1rem;
+      text-shadow:0 1px 2px rgba(0,0,0,0.5);
+    }
+    footer {
+      text-align:center; padding:1.5rem; font-size:0.9rem;
+      background:rgba(0,0,0,0.3); backdrop-filter: blur(5px);
+    }
+    .btn-toggle {
+      position:fixed; top:20px; right:20px;
+      background:rgba(255,255,255,0.8);
+      color:var(--primary);
+      border:none; padding:8px 14px;
+      border-radius:6px; cursor:pointer;
+      box-shadow:0 4px 10px rgba(0,0,0,0.3);
+      z-index:1000;
+      font-weight:600;
+    }
+    @media (max-width:600px) {
+      header h1 { font-size:1.7rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <button class="btn-toggle" onclick="toggleBG()">Stop Animation</button>
+
+  <header>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlTUdCZtaEbOtQ6P9gZpr4JP1pU2cV4G2U3A&s"
+         alt="Ashoka College Logo">
+    <h1>Ashoka Women's Engineering College</h1>
+    <p>Kurnool, Andhra Pradesh – Empowering Women Through Engineering</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#departments">Departments</a>
+    <a href="#facilities">Facilities</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="container">
+
+    <section id="about">
+      <h2>About the College</h2>
+      <div class="glass-card">
+        Ashoka Women's Engineering College, located in Kurnool (PIN 518002), Andhra Pradesh, fosters innovation, inclusivity, and women’s empowerment through a holistic engineering education and modern campus life.
+      </div>
+      <img src="https://www.ashokacollege.in/wp-content/uploads/2023/09/1.jpg" alt="Campus View" class="about-img">
+    </section>
+
+    <section id="departments">
+      <h2>Our Departments</h2>
+      <div class="grid">
+        <div class="facility-card">
+          <img src="https://api.hindustanuniv.ac.in/uploads/3_44f219ffa6.jpg" alt="Computer Science Department">
+          <h3>👩‍💻 Computer Science</h3>
+          <p>AI, ML, Web Technologies, and Data Science.</p>
+        </div>
+        <div class="facility-card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi6PU04zr0MfNFY1D-IOgSTMMG06cUTFoW4g&s" alt="Electronics Department">
+          <h3>📡 Electronics & Communication</h3>
+          <p>Embedded Systems and Communication Tech.</p>
+        </div>
+        <div class="facility-card">
+          <img src="https://www.citchennai.edu.in/wp-content/uploads/2025/04/CIVIL-ENGINEERING-1.webp" alt="Civil Engineering">
+          <h3>🏗️ Civil Engineering</h3>
+          <p>Smart Infrastructure Design & Planning.</p>
+        </div>
+        <div class="facility-card">
+          <img src="https://vignanits.ac.in/wp-content/uploads/2021/12/image-5.png" alt="Electrical Engineering">
+          <h3>🔌 Electrical Engineering</h3>
+          <p>Power Systems and Green Technologies.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="facilities">
+      <h2>Campus Facilities</h2>
+      <div class="grid">
+        <div class="facility-card">
+          <img src="https://www.vidyavision.com/CollegeUploads/Photos/2021-06-10-14-51-44_sj4.jpg" alt="Library Hall">
+          <h3>Central Library</h3>
+          <p>Rich collection with digital access & cozy zones.</p>
+        </div>
+        <div class="facility-card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCXOpI4-mKJ1jhlCEYxIpG5L0Xn4be9gWJDg&s" alt="Girls Hostel">
+          <h3>Girls Hostel</h3>
+          <p>Safe, modern accommodations with essential amenities.</p>
+        </div>
+        <div class="facility-card">
+          <img src="https://www.ashokacollege.in/wp-content/uploads/2023/10/lab1.jpeg" alt="Science Labs">
+          <h3>Hi‑Tech Labs</h3>
+          <p>Cutting‑edge labs for hands‑on engineering projects.</p>
+        </div>
+        <div class="facility-card">
+          <img src="https://www.ashokacollege.in/wp-content/uploads/2023/08/Sports.jpeg" alt="Sports Complex">
+          <h3>Sports & Wellness</h3>
+          <p>Playgrounds, courts, gym & wellness zones.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <div class="contact-card">
+        <p><strong>Address:</strong> Ashoka Women's Engineering College, Kurnool – 518002, Andhra Pradesh</p>
+        <p><strong>Email:</strong> info@ashokawomens.edu.in</p>
+        <p><strong>Phone:</strong> +91 98765 43210</p>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    &copy; 2025 Ashoka Women's Engineering College. All rights reserved.
+  </footer>
+
+  <script>
+    function toggleBG() {
+      document.body.classList.toggle('stopped');
+      event.target.textContent = document.body.classList.contains('stopped') ? 'Resume Animation' : 'Stop Animation';
+    }
+  </script>
+
+</body>
+</html>
